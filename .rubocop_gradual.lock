@@ -1,5 +1,5 @@
 {
-  "rubocop-ruby2_7.gemspec:3059603943": [
+  "rubocop-ruby2_7.gemspec:3323093347": [
     [19, 32, 10, "Gemspec/RequiredRubyVersion: `required_ruby_version` and `TargetRubyVersion` (2.7, which may be specified in .rubocop.yml) should be equal.", 4072499287]
   ],
   "spec/rubocop/ruby2_7/version_spec.rb:1495218422": [
